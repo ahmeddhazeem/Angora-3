@@ -1,0 +1,430 @@
+:root {
+    --lime-color: #ccff00; 
+    --dark-bg: #0b0b0b;    
+    --card-bg: #121214;    
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: #ffffff;
+    font-family: 'Arial Black', Gadget, sans-serif;
+    overflow-x: hidden;
+}
+
+.text-lime {
+    color: var(--lime-color) ;
+}
+
+.btn-lime {
+    background-color: var(--lime-color) ;
+    color: #000000 ;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-lime:hover {
+    opacity: 0.9;
+    transform: scale(1.02);
+}
+
+.logo-ticker-container::before {
+    content: "";
+    position: absolute;
+    top: -50%; 
+    left: 20%;
+    right: 20%;
+    bottom: -50%;
+    background: radial-gradient(circle, rgba(163, 255, 0, 0.15) 0%, transparent 70%);
+    z-index: 1; 
+    pointer-events: none;
+}
+
+
+.logo-ticker-container {
+    position: relative;
+    overflow: hidden;
+    padding-top: 50px; 
+    padding-bottom: 50px;
+}
+
+
+.logo-ticker-track {
+    position: relative;
+    z-index: 3;
+}
+.btn-outline-lime {
+    background-color: transparent;
+    color: var(--lime-color);
+    border: 2px solid var(--lime-color);
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+.btn-outline-lime:hover {
+    background-color: var(--lime-color);
+    color: #000000;
+}
+
+.navbar-nav .nav-link {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #ffffff;
+}
+.navbar-nav .nav-link.active {
+    color: var(--lime-color) ;
+}
+
+.hero-section {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    background: linear-gradient(rgba(11, 11, 11, 0.88), rgba(11, 11, 11, 0.93)), 
+                url('images/hero-bg.jpg') ;
+    background-size: cover;
+}
+
+.hero-title {
+    font-size: 4rem;
+    line-height: 1.1;
+    font-weight: 900;
+}
+
+.hero-desc {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+.image-glow-container {
+    border: 3px solid var(--lime-color);
+    box-shadow: 0 0 25px rgba(204, 255, 0, 0.25);
+    display: inline-block;
+    border-radius: 16px;
+    padding: 4px;
+}
+
+.hero-img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.floating-stats-card {
+    background-color: var(--card-bg);
+    border: 1px solid #222;
+    position: absolute;
+    bottom: -20px;
+    left: 30px;
+    width: 190px;
+    z-index: 10;
+}
+
+.icon-box-dim {
+    background-color: rgba(204, 255, 0, 0.1);
+    border-radius: 8px;
+    padding: 8px 12px;
+}
+
+.float-card-title {
+    font-family: sans-serif; 
+    font-size: 0.75rem;
+}
+
+
+.games-section {
+    background-color: #0b0b0b;
+}
+
+.fw-black {
+    font-weight: 900;
+    font-size: 2.5rem;
+}
+
+.game-card {
+    border-radius: 20px;
+    height: 320px;
+    background-color: #121214;
+    cursor: pointer;
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.game-card-img {
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+    transition: transform 0.6s ease;
+}
+
+.game-card-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(11, 11, 11, 0.95) 0%, rgba(204, 255, 0, 0.05) 50%, rgba(0, 0, 0, 0) 100%);
+    border-radius: 20px;
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(0.98);
+    transition: opacity 0.35s ease, transform 0.35s ease, visibility 0.35s;
+}
+
+.bg-blur {
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+}
+
+.game-card .badge {
+    padding: 8px 14px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.game-name {
+    font-size: 1.35rem;
+}
+
+.game-card:hover {
+    transform: translateY(-12px);
+}
+
+.game-card:hover .game-card-overlay {
+    opacity: 1;
+    visibility: visible;
+    transform: scale(1);
+}
+
+.game-card:hover .game-card-img {
+    transform: scale(1.04);
+}
+
+.btn-carousel {
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-color: #333;
+    transition: all 0.3s ease;
+}
+.btn-carousel:hover {
+    background-color: var(--lime-color) 
+    border-color : var(--lime-color) 
+}
+.btn-carousel:hover i {
+    color: #000000 
+}
+
+.btn-view-all {
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 0.85rem;
+}
+.tracking-wider {
+    letter-spacing: 2px;
+}
+.what-we-do-section {
+    background-color: #0b0e14; 
+}
+
+
+.service-card {
+    background-color: #131722;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    height: 200px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.service-icon i {
+    color: #a3ff00; 
+}
+
+
+.service-card:hover {
+    transform: translateY(-5px);
+    border-color: #a3ff00;
+    box-shadow: 0 10px 20px rgba(163, 255, 0, 0.1);
+}
+
+
+.service-card.featured {
+    background-color: #a3ff00;
+    border: none;
+    height: 200px;
+    padding: 0;
+    overflow: hidden;
+}
+
+.service-card.featured .featured-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.service-card.featured:hover .featured-img {
+    transform: scale(1.08); 
+}
+
+
+.logo-ticker-container {
+    position: relative;
+    overflow: hidden;
+    padding: 60px 0; 
+    background-color: #0b0e14;
+}
+
+
+.logo-ticker-container::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60%;
+    height: 120px;
+    background: radial-gradient(circle, rgba(163, 255, 0, 0.15) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.logo-ticker-container::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, #0b0e14 0%, transparent 15%, transparent 85%, #0b0e14 100%);
+    pointer-events: none;
+    z-index: 2;
+}
+
+
+.logo-ticker-track {
+    display: flex;
+    gap: 40px;
+    animation: scrollLogos 25s linear infinite;
+    position: relative;
+    z-index: 3; 
+}
+
+.logo-item {
+    background-color: #131722;
+    padding: 15px 25px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-item img {
+    height: 40px;
+    width: auto;
+}
+
+@keyframes scrollLogos {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+.team-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    cursor: pointer;
+    border: 2px solid transparent; 
+    transition: all 0.4s ease;
+}
+
+.team-card img {
+    width: 100%;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.team-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4); 
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 20px;
+    opacity: 0; 
+    transition: all 0.4s ease;
+}
+
+
+.team-card:hover img {
+    transform: scale(1.05); 
+}
+
+.team-card:hover .team-overlay {
+    opacity: 1; 
+    
+    background: rgba(204, 255, 0, 0.3); 
+}
+
+.team-card:hover {
+    
+    border: 2px solid #ccff00; 
+}
+/* Dark theme adjustments */
+.bg-secondary {
+    background-color: #1a1a1f !important; 
+}
+
+.bg-success {
+    background: linear-gradient(135deg, #a8e063, #56ab2f); 
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border: 1px solid #ccff00 
+}
+
+.btn-success {
+    background-color: #ccff00;
+    color: #000;
+    font-weight: bold;
+    border: none;
+}
+:root {
+    --lime-color: #ccff00;
+}
+
+.bg-card {
+    background-color: #1a1e23; 
+}
+
+.bg-lime {
+    background-color: var(--lime-color);
+}
+
+.text-lime {
+    color: var(--lime-color);
+}
+
+.btn-lime {
+    background-color: var(--lime-color);
+    color: #000;
+    padding: 12px;
+}
+
+.form-control {
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.form-control:focus {
+    background-color: #252a31 
+    border: 1px solid var(--lime-color) 
+    color: white;
+}
